@@ -17,7 +17,6 @@ public:
             prev=curr;
             curr=nextNode;
         }
-
         ListNode* first=head;
         ListNode* second=prev;
 
