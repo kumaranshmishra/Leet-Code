@@ -11,7 +11,6 @@ public:
         ListNode* curr=slow->next;
         slow->next=NULL;
         ListNode* prev=NULL;
-
         while(curr) {
             ListNode* nextNode=curr->next;
             curr->next=prev;
